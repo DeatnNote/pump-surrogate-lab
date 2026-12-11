@@ -1,0 +1,30 @@
+{
+  "model": "pinn_extrap",
+  "n_train": 200,
+  "seed": 2,
+  "lam": 1.0,
+  "fit_seconds": 47.780765533447266,
+  "in_domain": {
+    "mape_flow_m3s": 3.4585300482354433,
+    "mape_head_m": 4.48088193448664,
+    "mape_power_kw": 4.618169253388046,
+    "p90_ape_flow_m3s": 6.865683571030246,
+    "p90_ape_head_m": 8.649028201680704,
+    "p90_ape_power_kw": 9.223976730591048,
+    "mape_flow_m3s_high_cv": 5.511025558577183,
+    "mape_head_m_high_cv": 6.559872517938848,
+    "mape_power_kw_high_cv": 7.101548839734477
+  },
+  "extrapolation": {
+    "mape_flow_m3s": 2.7530253748089164,
+    "mape_head_m": 5.376200198439545,
+    "mape_power_kw": 34.576646403000815,
+    "p90_ape_flow_m3s": 5.032394287566279,
+    "p90_ape_head_m": 10.436371292792671,
+    "p90_ape_power_kw": 42.53970003265711,
+    "mape_flow_m3s_high_cv": 3.2678656830823654,
+    "mape_head_m_high_cv": 4.9880414376182935,
+    "mape_power_kw_high_cv": 38.84447911904984
+  },
+  "predict_seconds_6000": 0.00925588607788086
+}

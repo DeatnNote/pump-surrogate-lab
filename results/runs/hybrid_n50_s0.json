@@ -1,0 +1,30 @@
+{
+  "model": "hybrid",
+  "n_train": 50,
+  "seed": 0,
+  "lam": 1.0,
+  "fit_seconds": 8.301404237747192,
+  "in_domain": {
+    "mape_flow_m3s": 1.0437753489408348,
+    "mape_head_m": 1.4649886425583725,
+    "mape_power_kw": 1.4990665963922216,
+    "p90_ape_flow_m3s": 2.048300421044153,
+    "p90_ape_head_m": 2.859692932353529,
+    "p90_ape_power_kw": 3.095720155536967,
+    "mape_flow_m3s_high_cv": 1.325319935678227,
+    "mape_head_m_high_cv": 1.708943483309393,
+    "mape_power_kw_high_cv": 1.9885003124967322
+  },
+  "extrapolation": {
+    "mape_flow_m3s": 1.0403764963688713,
+    "mape_head_m": 2.5621803294221284,
+    "mape_power_kw": 14.957225323198816,
+    "p90_ape_flow_m3s": 1.8526186747252715,
+    "p90_ape_head_m": 4.26550958296892,
+    "p90_ape_power_kw": 19.513709818136345,
+    "mape_flow_m3s_high_cv": 1.21361279487914,
+    "mape_head_m_high_cv": 3.3469183285038686,
+    "mape_power_kw_high_cv": 18.468127291989283
+  },
+  "predict_seconds_6000": 0.03299880027770996
+}

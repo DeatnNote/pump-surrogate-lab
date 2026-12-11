@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "seed": 9002,
+  "n_rows": 3000,
+  "noise_rel_sd": 0.0,
+  "domain": {
+    "speed_rpm": [
+      1600,
+      1900
+    ],
+    "diameter_m": [
+      0.3,
+      0.4
+    ],
+    "length_m": [
+      50,
+      500
+    ],
+    "roughness_mm": [
+      0.02,
+      0.5
+    ],
+    "static_head_m": [
+      0,
+      15
+    ],
+    "minor_loss_K": [
+      2,
+      20
+    ],
+    "solids_cv": [
+      0.2,
+      0.3
+    ]
+  },
+  "rejected_no_operating_point": 0,
+  "schema": {
+    "speed_rpm": {
+      "unit": "rpm",
+      "min": 500,
+      "max": 2500
+    },
+    "diameter_m": {
+      "unit": "m",
+      "min": 0.05,
+      "max": 0.6
+    },
+    "length_m": {
+      "unit": "m",
+      "min": 10,
+      "max": 2000
+    },
+    "roughness_mm": {
+      "unit": "mm",
+      "min": 0.001,
+      "max": 2.0
+    },
+    "static_head_m": {
+      "unit": "m",
+      "min": 0,
+      "max": 60
+    },
+    "minor_loss_K": {
+      "unit": "-",
+      "min": 0,
+      "max": 50
+    },
+    "solids_cv": {
+      "unit": "vol frac",
+      "min": 0,
+      "max": 0.4
+    },
+    "flow_m3s": {
+      "unit": "m^3/s",
+      "min": 0,
+      "max": 1.0
+    },
+    "head_m": {
+      "unit": "m",
+      "min": 0,
+      "max": 100
+    },
+    "power_kw": {
+      "unit": "kW",
+      "min": 0,
+      "max": 2000
+    }
+  }
+}
